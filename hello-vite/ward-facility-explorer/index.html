@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bengaluru Ward Facility Explorer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div><p class="eyebrow">BENGALURU CIVIC DASHBOARD</p><h1>Ward facility explorer</h1></div>
+    <span class="local-tag">Local sample data</span>
+  </header>
+  <main>
+    <section class="controls panel" aria-label="Facility filters">
+      <div><label for="bboxPreset">Area / bounding box</label>
+        <select id="bboxPreset">
+          <option value="full">Full area</option>
+          <option value="shivajinagar">Shivajinagar only</option>
+          <option value="empty">Empty area</option>
+        </select>
+      </div>
+      <div><label for="typeFilter">Facility type</label>
+        <select id="typeFilter">
+          <option value="all">All facility types</option>
+          <option value="hospital">Hospital</option>
+          <option value="phc">PHC</option>
+          <option value="school">School</option>
+        </select>
+      </div>
+      <button id="reloadButton" type="button">Reload data</button>
+    </section>
+
+    <section class="summary" aria-label="Facility counts">
+      <article class="chip"><span>Hospitals</span><strong id="hospitalCount">—</strong></article>
+      <article class="chip"><span>PHCs</span><strong id="phcCount">—</strong></article>
+      <article class="chip"><span>Schools</span><strong id="schoolCount">—</strong></article>
+      <article class="chip"><span>Visible facilities</span><strong id="visibleCount">—</strong></article>
+    </section>
+
+    <section id="status" class="status panel loading" role="status" aria-live="polite">
+      <strong>Loading data</strong><p>Reading local ward and facility GeoJSON…</p>
+    </section>
+
+    <section class="content-grid">
+      <section class="panel">
+        <div class="section-heading"><div><p class="eyebrow">GEOGRAPHIC VIEW</p><h2>Facilities in selected area</h2></div></div>
+        <div id="map" class="map" aria-label="Schematic map preview"></div>
+        <p class="hint">Schematic SVG preview. Coordinates use longitude, latitude order.</p>
+      </section>
+      <section class="panel">
+        <div class="section-heading"><div><p class="eyebrow">INVENTORY</p><h2>Facility list</h2></div></div>
+        <ul id="facilityList" class="facility-list"></ul>
+      </section>
+    </section>
+  </main>
+  <footer>Ward Facility Explorer · Local GeoJSON demo</footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

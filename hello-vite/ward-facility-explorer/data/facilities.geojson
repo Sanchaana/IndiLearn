@@ -1,0 +1,20 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"name": "Shivajinagar General Hospital", "type": "hospital", "ward": "Shivajinagar"},
+      "geometry": {"type": "Point", "coordinates": [77.5946,12.9850]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "Indiranagar UPHC", "type": "phc", "ward": "Indiranagar"},
+      "geometry": {"type": "Point", "coordinates": [77.6400,12.9780]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "Government Primary School", "type": "school", "ward": "Shivajinagar"},
+      "geometry": {"type": "Point", "coordinates": [77.5900,12.9870]}
+    }
+  ]
+}

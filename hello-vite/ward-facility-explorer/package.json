@@ -1,0 +1,9 @@
+{
+  "name": "ward-facility-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --input-type=module -e \"import('./app.js').then(m => console.log(m.runChecks()))\""
+  }
+}

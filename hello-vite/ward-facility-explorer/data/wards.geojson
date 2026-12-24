@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"ward": "Shivajinagar", "ward_no": "90"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.580,12.976],[77.600,12.976],[77.600,12.994],[77.580,12.994],[77.580,12.976]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {"ward": "Indiranagar", "ward_no": "ಸ್ಥಳೀಯ-1"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.630,12.970],[77.655,12.970],[77.655,12.990],[77.630,12.990],[77.630,12.970]]]
+      }
+    }
+  ]
+}
